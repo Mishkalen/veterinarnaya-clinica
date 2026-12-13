@@ -1,0 +1,104 @@
+body {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 auto;
+}
+.header_menu {
+    display: flex;
+    justify-content: space-around;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-right: 50px;
+    font-family:corbel;
+
+}
+.header_menu p {
+    color:white;
+}
+
+header {
+    background-color: orange
+}
+.header_text {
+    color: white;
+    font-family:corbel;
+}
+.klina{
+    font-family:corbel;
+}
+.header_info {
+    display: flex;
+    justify-content: center;
+}
+.header_text {
+    width: 600px;
+    padding-top: 150px;
+    margin-left: 30px;
+}
+.header_img {
+    padding-right: 40px;
+}
+.zap {
+    text-decoration: none;
+    color: white;
+}
+.header_a a{
+    margin-left: 10px;
+    color: white;
+    text-decoration: none;
+}
+.about_clinic {
+    display: flex;
+    justify-content: center;
+}
+.about_img {
+    margin-top: 50px;
+}
+.services {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.services article {
+    width: 250px;
+    box-shadow: 0px 0px 50px 0px rgba(34, 60, 80, 0.2);
+    margin: 12px;
+    padding: 10px;
+    border-radius: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.gallery article {
+    width: 150px;
+    margin: 10px;
+}
+        
+.gallery article img{
+    width: 150px;
+    border-radius: 10px;
+}
+nav {
+    margin-top: 17px;
+}
+.header_a {
+    margin-top: 17px;
+}
+.about_text {
+    margin-left: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.action_text {
+    margin-left: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.class_action {
+    display: flex;
+    justify-content: baseline;
+}
